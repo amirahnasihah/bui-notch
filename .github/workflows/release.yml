@@ -49,7 +49,7 @@ jobs:
             core.setOutput('version', version);
             core.setOutput('release_note_name', releaseNoteName);
 
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter-config.yml
           tag: ${{ steps.calver.outputs.version }}
